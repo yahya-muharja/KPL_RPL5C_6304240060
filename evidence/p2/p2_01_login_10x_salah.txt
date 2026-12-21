@@ -1,0 +1,15 @@
+Target: http://127.0.0.1:3000/rest/user/login (App version: {"version":"20.2.0"})
+Akun uji: uji.a@lab.test
+
+Percobaan #01 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #02 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #03 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #04 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #05 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #06 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #07 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #08 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #09 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+Percobaan #10 -> HTTP 401 | RateLimitHeader={} | Body=Invalid email or password.
+
+Kesimpulan: Seluruh 10 percobaan gagal menghasilkan HTTP 401 tanpa 429/lockout/CAPTCHA.

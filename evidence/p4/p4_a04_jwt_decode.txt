@@ -1,0 +1,29 @@
+Token (disamarkan): eyJ0eXAiOiJK...mC_K3A
+HEADER :
+{
+  "typ": "JWT",
+  "alg": "RS256"
+}
+PAYLOAD (ringkas tanpa nilai sensitif):
+{
+  "status": null,
+  "bid": 6,
+  "iat": 1797879178,
+  "exp": null,
+  "data_fields_only": [
+    "id",
+    "username",
+    "email",
+    "password",
+    "role",
+    "deluxeToken",
+    "lastLoginIp",
+    "profileImage",
+    "totpSecret",
+    "isActive",
+    "createdAt",
+    "updatedAt",
+    "deletedAt"
+  ],
+  "role": "customer"
+}

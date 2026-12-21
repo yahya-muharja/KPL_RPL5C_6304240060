@@ -1,0 +1,3 @@
+GET /rest/admin/application-version -> HTTP 200 | {"version":"20.2.0"}
+GET /api-docs/ -> HTTP 200 (Swagger UI terbuka)
+GET /ftp/ -> HTTP 200 (Directory listing aktif, panjang=11265 bytes)

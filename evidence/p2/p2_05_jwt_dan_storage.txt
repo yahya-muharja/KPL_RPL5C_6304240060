@@ -1,0 +1,7 @@
+POST /rest/user/login -> HTTP 200
+Akun: uji.a@lab.test | bid: 6
+Token (disamarkan): eyJ0eXAiOiJK...bk0Vvo
+Header JWT: {"typ": "JWT", "alg": "RS256"}
+Klaim Payload (top-level): ['data', 'bid', 'iat']
+Klaim di dalam payload.data (nama field saja): ['id', 'username', 'email', 'password', 'role', 'deluxeToken', 'lastLoginIp', 'profileImage', 'totpSecret', 'isActive', 'createdAt', 'updatedAt', 'deletedAt']
+iat: 1797879073 | exp: None | selisih: -1797879073 detik

@@ -1,0 +1,42 @@
+{
+  "storage": {
+    "localStorageKeys": [
+      "token"
+    ],
+    "sessionStorageKeys": [
+      "bid"
+    ],
+    "sessionStorageBid": "6",
+    "hasTokenInLocalStorage": true
+  },
+  "cookies": [
+    {
+      "name": "language",
+      "value_masked": "en",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "welcomebanner_status",
+      "value_masked": "dismiss",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cookieconsent_status",
+      "value_masked": "dismiss",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "token",
+      "value_masked": "eyJ0eXAiOiJK...q8ok50",
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ]
+}

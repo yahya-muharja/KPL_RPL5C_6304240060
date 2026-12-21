@@ -1,0 +1,22 @@
+GET http://127.0.0.1:3000/ -> HTTP 200
+
+Access-Control-Allow-Origin: *
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Feature-Policy: payment 'self'
+X-Recruiting: /#/jobs
+Accept-Ranges: bytes
+Cache-Control: public, max-age=0
+Last-Modified: Mon, 21 Dec 2026 16:54:17 GMT
+ETag: W/"24b1-1a299867d4a"
+Content-Type: text/html; charset=UTF-8
+Content-Length: 9393
+Vary: Accept-Encoding
+Date: Mon, 21 Dec 2026 18:51:12 GMT
+Connection: close
+
+Header keamanan yang TIDAK ADA:
+- Content-Security-Policy: TIDAK ADA
+- Strict-Transport-Security: TIDAK ADA
+- Referrer-Policy: TIDAK ADA
+- Permissions-Policy: TIDAK ADA

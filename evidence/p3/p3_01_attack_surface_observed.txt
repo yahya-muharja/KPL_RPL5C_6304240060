@@ -1,0 +1,14 @@
+Attack Surface Observed (Playwright network log pada http://127.0.0.1:3000)
+Akun uji: uji.a@lab.test (bid=6)
+
+GET    /rest/admin/application-version | AuthHeader=False
+GET    /rest/admin/application-configuration | AuthHeader=False
+GET    /api/Challenges/?name=Score%20Board | AuthHeader=False
+GET    /rest/languages | AuthHeader=False
+GET    /rest/user/whoami?fields=email | AuthHeader=False
+POST   /rest/user/login | AuthHeader=False
+GET    /rest/basket/6 | AuthHeader=True
+GET    /api/Quantitys/ | AuthHeader=True
+GET    /rest/products/search?q= | AuthHeader=True
+POST   /api/BasketItems/ | AuthHeader=True
+GET    /api/Products/1?d=Tue%20Dec%2022%202026 | AuthHeader=True

@@ -1,0 +1,25 @@
+flowchart LR
+    E1["E1 Pelanggan (Browser)"]
+    E2["E2 Penyerang / Bot Eksternal"]
+    subgraph TB["Trust Boundary: Zona Server (http://127.0.0.1:3000)"]
+        P1(("P1 Autentikasi & Sesi (/rest/user/login)"))
+        P2(("P2 Katalog & Pencarian (/rest/products/search)"))
+        P3(("P3 Keranjang & Checkout (/rest/basket/:id)"))
+        P4(("P4 Pengelolaan Alamat & Pembayaran (/api/Addresss, /api/Cards)"))
+        D1[("D1 Tabel Users & SecurityAnswers")]
+        D2[("D2 Tabel Products & Quantitys")]
+        D3[("D3 Tabel Baskets & BasketItems")]
+        D4[("D4 Logs & Session TokenMap")]
+    end
+    E1 -- "F1 kredensial (email, password)" --> P1
+    E2 -. "F2 percobaan login berulang" .-> P1
+    P1 -- "F3 query user" --> D1
+    P1 -- "F4 JWT RS256" --> E1
+    E1 -- "F5 kata kunci q" --> P2
+    P2 -- "F6 query produk" --> D2
+    E1 -- "F7 Bearer JWT + id keranjang" --> P3
+    P3 -- "F8 baca/ubah item" --> D3
+    P3 -- "F9 validasi stok" --> D2
+    E1 -- "F10 Bearer JWT + data alamat/kartu" --> P4
+    P1 -- "F11 catat sesi" --> D4
+    P3 -- "F12 catatan order" --> D4

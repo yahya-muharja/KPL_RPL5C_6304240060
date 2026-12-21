@@ -1,0 +1,6 @@
+Pemeriksaan tag <script> dan <link> eksternal pada HTML awal (http://127.0.0.1:3000/):
+- <link rel="preconnect" href="https://fonts.googleapis.com">
+- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+Jumlah tag eksternal tanpa atribut integrity (SRI): 2 dari 2
+Jumlah tag <script src=...> lokal: 3
